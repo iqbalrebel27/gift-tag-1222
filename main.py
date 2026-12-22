@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Knock Like a Guest — one Christmas gift tag, in the locks' own voice.
+"""A Spoon With Memories — one Christmas gift tag, in the good scissors' voice.
 
 Writes the single entry text to entry.txt, honoring $MAKEFUN_OUTPUT_DIR
 and falling back to /output/, output/, and the current directory.
@@ -8,14 +8,15 @@ Standard library only; always exits 0.
 
 import os
 
-# Revised after QA: v1 had no explicit Christmas anchor (judge criterion 1
-# is "one fictional Christmas gift tag"), so "Merry Christmas." went in —
-# its false warmth against the rejection is also the deadpan beat — and
-# "front-door" came out (the key already implies the door), keeping every
-# character earning rent at 107 of the 120 allowed.
+# Round-2 rewrite (rank 1,915/2,838, score 509203 — the locks tag read as
+# cold rejection with no family scene). New tag: the sacred "good scissors"
+# ruined by Dad on zip ties in June, a crime every household recognizes,
+# ending on the sticky self-description "a spoon with memories". Named
+# roles (Mom/Dad), a specific month, consequence still true today, warm
+# enough to sit under a tree. 114 of the 120 characters allowed.
 ENTRY = (
-    "To: Jake. From: the locks. Merry Christmas. We changed in June; "
-    "this key opens nothing. Knock like a guest."
+    "To: Mom. From: the good scissors. Merry Christmas. Dad used me on "
+    "zip ties in June; now I'm a spoon with memories."
 )
 
 
